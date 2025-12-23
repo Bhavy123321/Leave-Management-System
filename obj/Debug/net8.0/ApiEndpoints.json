@@ -1,0 +1,160 @@
+[
+  {
+    "ContainingType": "LeaveAPI.Controllers.leaveController",
+    "Method": "GetLeave",
+    "RelativePath": "api/leave",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveAPI.Controllers.leaveController",
+    "Method": "InsertLeaveType",
+    "RelativePath": "api/leave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "leaveTypeDTO",
+        "Type": "LeaveAPI.Models.LeaveTable\u002BLeaveTypeDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveAPI.Controllers.leaveController",
+    "Method": "GetLeaveById",
+    "RelativePath": "api/leave/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveAPI.Controllers.leaveController",
+    "Method": "DeleteLeaveById",
+    "RelativePath": "api/leave/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveAPI.Controllers.leaveController",
+    "Method": "UpdateLeave",
+    "RelativePath": "api/leave/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "LeaveAPI.Models.LeaveTable\u002BUpdateLeaveDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveAPI.Controllers.LeaveTypewiseController",
+    "Method": "GetAllTypewiseLeave",
+    "RelativePath": "api/LeaveTypewise",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveAPI.Controllers.LeaveTypewiseController",
+    "Method": "InsertTypewiseLeave",
+    "RelativePath": "api/LeaveTypewise",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "leaveTypewise",
+        "Type": "LeaveAPI.Models.LeaveTypewiseLeave",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveAPI.Controllers.LeaveTypewiseController",
+    "Method": "GetTypewiseLeaveById",
+    "RelativePath": "api/LeaveTypewise/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveAPI.Controllers.LeaveTypewiseController",
+    "Method": "DeleteTypewiseLeave",
+    "RelativePath": "api/LeaveTypewise/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LeaveAPI.Controllers.LeaveTypewiseController",
+    "Method": "UpdateTypewiseLeave",
+    "RelativePath": "api/LeaveTypewise/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "leaveTypewise",
+        "Type": "LeaveAPI.Models.LeaveTypewiseLeave",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
